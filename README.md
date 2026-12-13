@@ -33,3 +33,7 @@ python -m http.server 8000
 ```
 
 Then open http://localhost:8000.
+
+## Publishing
+
+Pushing to `main` updates https://rahulchalla.com/counter through GitHub Pages, usually within a minute or two.
